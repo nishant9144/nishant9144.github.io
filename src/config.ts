@@ -17,6 +17,8 @@ export const siteConfig = {
     "Rust",
     "Python",
     "Java",
+    "Node.js",
+    "MongoDB",
     "Linux",
     "Multithreading",
     "Networking",
@@ -34,6 +36,13 @@ export const siteConfig = {
         "Lock-free, symbol-sharded market-data engine: a bit-stuffed 64-bit packet decoder feeding per-symbol L2 order books, parallelised across symbols so shards never synchronise. ~83 ns p50 per packet and a 3.74x speedup on 4 cores.",
       link: "https://github.com/nishant9144/Order-book",
       skills: ["C++20", "OpenMP"],
+    },
+    {
+      name: "BonVoyage API",
+      description:
+        "REST API for a group trip-planning app. Plans the best order to visit places using traffic-aware travel times and opening hours from Google Maps: an exact branch-and-bound search returns the top 5 itineraries in milliseconds. Also handles trip chat and expense splitting, with JWT auth.",
+      link: "https://github.com/nishant9144/bonvoyage-api",
+      skills: ["Node.js", "Express", "MongoDB", "Google Maps API"],
     },
     {
       name: "Maximum-Margin Sparse Neural Networks",
