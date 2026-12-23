@@ -120,7 +120,7 @@ export const siteConfig = {
   education: [
     {
       school: "Indian Institute of Technology Delhi",
-      degree: "B.Tech in Computer Science and Engineering (CGPA 8.14/10)",
+      degree: "B.Tech in Computer Science and Engineering (CGPA 8.10/10)",
       dateRange: "2023 - 2027",
       achievements: [
         "JEE Advanced 2023: All India Rank 584 of 150,000+; JEE Main: AIR 638 (99.95 percentile)",
