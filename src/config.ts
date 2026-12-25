@@ -34,7 +34,7 @@ export const siteConfig = {
       name: "Low-Latency Parallel Order Book",
       description:
         "Lock-free, symbol-sharded market-data engine: a bit-stuffed 64-bit packet decoder feeding per-symbol L2 order books, parallelised across symbols so shards never synchronise. ~83 ns p50 per packet and a 3.74x speedup on 4 cores.",
-      link: "https://github.com/nishant9144/Order-book",
+      link: "https://github.com/nishant9144/TickPath",
       skills: ["C++20", "OpenMP"],
     },
     {
