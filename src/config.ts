@@ -111,7 +111,7 @@ export const siteConfig = {
       dateRange: "Ongoing",
       bullets: [
         "FRRouting (C): fixed bgpd naming every BGP instance's work queue \"process_queue (null)\" and passing NULL to a format string; backported to 5 stable releases (#24407)",
-        "uutils/coreutils (Rust): closed a symlink-swap race in du with O_NOFOLLOW (#16321), kept permissions and ACLs on cross-device mv (#16222), fixed dd on output FIFOs (#16225); a 45x faster mv (#16274) is in review",
+        "uutils/coreutils (Rust): closed a symlink-swap race in du with O_NOFOLLOW (#16321), kept permissions and ACLs on cross-device mv (#16222), fixed dd on output FIFOs (#16225); a 19x faster mv (#16274) is in review",
         "IronCalc (Rust): stopped exported .xlsx files from triggering Excel's repair prompt (#1720), fixed a panic on unevaluated formulas (#1757), and matched Excel's BASE limit at 2^53 (#1691)",
         "QuantLib (C++): fixed theta and vanna in BachelierCalculator (#3080)",
       ],
